@@ -1,6 +1,9 @@
 # 🏄‍♂️ Khalid
 
-**`Full-Stack Developer | Laravel & React Specialist`**
+**`ERP Specialist | Senior Laravel Developer`**
+
+🧰 I have built several ERP systems to  help businesses run their company smoothly and make their company run easily.
+My main approach is understanding the business domain and then building the system around it.
 
 🚀 I help businesses and individuals build **reliable, secure, and scalable web applications**.  
 I am also a **SaaS Builder** and **AI / Autonomous Systems Architect** with a **user-first mindset**.
